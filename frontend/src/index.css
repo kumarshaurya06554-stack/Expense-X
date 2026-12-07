@@ -1,0 +1,19 @@
+@import './assets/styles/variables.css';
+@import './assets/styles/layout.css';
+@import './assets/styles/components.css';
+@import './assets/styles/pages.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background-color: var(--bg-app);
+  color: var(--text-primary);
+}
